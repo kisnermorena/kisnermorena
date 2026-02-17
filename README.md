@@ -1,16 +1,29 @@
-## Hi there 👋
+## Hola, soy Morena 🫧
+Estudiante de la Licenciatura en Ciencias de la Computación en la Universidad Nacional del Sur. 
+Actualmente estoy en formación técnica, ampliando mi conocimiento en desarrollo frontend, tecnologías web y bases de datos.
 
-<!--
-**kisnermorena/kisnermorena** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## Herramientas y Tecnologías
+- Java - Intermedio
+- HTML/CSS - Básico/Intermedio
+- JavaScript - Básico
+- SQL - Básico
+- VS Code
+- Git/GitHub
 
-Here are some ideas to get you started:
+## Proyectos
+En este perfil comparto proyectos académicos así como prácticas personales en mi proceso de desarrollo profesional.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Intereses 
+- Desarrollo Frontend y Backend
+- Bases de datos
+- Buenas prácticas de programación
+- Trabajo en equipo
+
+## Actualmente
+- Profundizando en estructuras de datos
+- Practicando desarrollo web con JavaScript
+- Aprendiendo fundamentos de bases de datos con MySQL
+
+## Contacto
+📫 Contacto: mrnkisner06@gmail.com  
+🔗 LinkedIn: linkedin.com/in/morena-kisner
